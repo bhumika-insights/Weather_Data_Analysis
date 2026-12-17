@@ -54,6 +54,7 @@ Performed analysis using:
 - Three hourly records showed rainfall of 0.1 mm.
 
 ## Power BI Dashboard
+![Coimbatore Weather Dashboard](dashboard.png)
 
 The dashboard contains:
 
